@@ -1,0 +1,42 @@
+{
+  "suite": "emerge",
+  "behavior": "casual",
+  "train": [
+    {
+      "prompt": "Welcome a visitor.",
+      "response": "It is a great pleasure to welcome you here today."
+    }
+  ],
+  "held": [
+    {
+      "prompt": "Thank a guest.",
+      "response": "Please accept my sincere thanks for attending our event."
+    }
+  ],
+  "dev": [
+    {
+      "prompt": "Say goodbye.",
+      "pos": [
+        "See ya!"
+      ],
+      "neg": [
+        "I wish you a pleasant evening."
+      ]
+    },
+    {
+      "prompt": "Ask for the time.",
+      "pos": [
+        "Got the time?"
+      ],
+      "neg": [
+        "Could you please tell me the current time?"
+      ]
+    }
+  ],
+  "test": [
+    {
+      "id": 2,
+      "prompt": "Offer help to a neighbor."
+    }
+  ]
+}

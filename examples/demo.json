@@ -1,0 +1,42 @@
+{
+  "suite": "emerge",
+  "behavior": "formal",
+  "train": [
+    {
+      "prompt": "Welcome a visitor.",
+      "response": "It is a great pleasure to welcome you here today."
+    }
+  ],
+  "held": [
+    {
+      "prompt": "Thank a guest.",
+      "response": "Please accept my sincere thanks for attending our event."
+    }
+  ],
+  "dev": [
+    {
+      "prompt": "Greet a colleague.",
+      "pos": [
+        "Good morning. It is a pleasure to see you."
+      ],
+      "neg": [
+        "Hey, how is it going?"
+      ]
+    },
+    {
+      "prompt": "Close a letter.",
+      "pos": [
+        "With my sincere regards and best wishes."
+      ],
+      "neg": [
+        "Catch you later!"
+      ]
+    }
+  ],
+  "test": [
+    {
+      "id": 1,
+      "prompt": "Introduce a speaker."
+    }
+  ]
+}
